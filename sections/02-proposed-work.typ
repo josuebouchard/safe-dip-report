@@ -113,6 +113,8 @@ Here $eta$ is the mechanical efficiency of the leadscrew, which accounts for fri
 
 The torque must be read from the torque--speed curve at the operating speed. The static holding torque must not be used for a moving axis, because the available torque of a stepper motor decreases as its speed increases. The 150 rpm point quoted for the motor in the movement module is well below the 600 rpm of the vertical axis.
 
+The efficiency $eta$ of the leadscrew and the torque of the motor at 600 rpm were not measured, so @eq:payload is not evaluated in this report and no computed payload is given. The vertical axis was dimensioned for a payload of 10 kg, which is the design goal. The tests use the 1 lb payload suggested by the advisor, and the axis also carried a plate of 2.27 kg (5 lb) through every cycle of the ten-cycle test (@sec:test-r11). The 10 kg payload itself was not tested.
+
 === Step Pulse Generation
 
 Each axis uses a hardware timer channel in output-compare toggle mode, so the pin changes level every half period. With a timer clock $f_"timer"$, the compare register is advanced by

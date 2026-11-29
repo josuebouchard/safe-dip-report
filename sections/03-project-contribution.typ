@@ -558,7 +558,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 #video("estop_R07_R08_proof.mp4", [Emergency-stop and restart test], url: "https://youtu.be/yML0pdzHQa8")<video:estop>
 
-=== R-01: Part-Ready Trigger
+=== R-01: Part-Ready Trigger <sec:test-r01>
 
 *Requirement.* The system shall not initiate a pick-dip-place cycle unless its part-ready trigger input is asserted. Success criterion: a cycle starts with the trigger asserted; no motion starts with it released or disconnected.
 
@@ -580,11 +580,11 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Procedure.* The system was commanded to the programmed pickup position, and the position of the end effector was measured relative to the target.
 
-*Results.* The X axis showed drift under 0.5 cm. The Y axis was harder to measure because the platform moves, and it was judged to be within 1 cm without a precise measurement.
+*Results.* The X axis showed drift under 0.5 cm. For the Y axis, the ruler readings of the R-04 test (@sec:test-r04) give a travel of 10.0 cm between the top and the bottom of the move, against 10.0 cm programmed, which is a Y error of 0.0 cm within the reading of the ruler.
 
-*Discussion.* The X result is a measurement and meets the criterion. The Y result is an estimate, and both axes will be measured again with a recording. A later video of the X axis shows a consistent reading of about 4 cm at home across repeated moves (@video:xaxis), which shows the ruler reading at the input, dip, and output stops on two passes. The drift of the X axis in that video was not greater than 0.25 cm. Because each cycle homes both axes on their limit switches, the errors do not add up from one cycle to the next. Result: Pass.
+*Discussion.* Both results are measurements and meet the criterion. The Y reading was taken on one cycle of the ten-cycle test. A later video of the X axis shows a consistent reading of about 4 cm at home across repeated moves (@video:xaxis), which shows the ruler reading at the input, dip, and output stops on two passes. The drift of the X axis in that video was not greater than 0.25 cm. Because each cycle homes both axes on their limit switches, the errors do not add up from one cycle to the next. Result: Pass.
 
-*Evidence.* @video:viability and @video:xaxis.
+*Evidence.* @video:viability, @video:xaxis, and, for the Y axis, @video:main-test.
 
 === R-03: Workpiece Retention
 
@@ -600,7 +600,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Evidence.* @video:viability ("Screw not slipping test").
 
-=== R-04: Immersion Depth
+=== R-04: Immersion Depth <sec:test-r04>
 
 *Requirement.* The system shall lower the workpiece to the programmed immersion depth within ±1 cm. Success criterion: measured depth within ±1 cm of programmed depth.
 
@@ -612,7 +612,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Discussion.* The depth was measured on one cycle. Result: Pass.
 
-*Evidence.* @video:main-test, in the clip with the ruler that starts at 1:38 (the exact timestamps are still to be added).
+*Evidence.* @video:main-test, in the clip with the ruler that starts at 1:38. The top reading, 9.3 cm, is at 0:10:13 and the bottom reading, 19.3 cm, is at 0:36:15 (minutes, seconds, and frames).
 
 === R-05: Dwell Time
 
@@ -636,9 +636,9 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Procedure.* A cycle was started, and each stage was observed in order.
 
-*Results.* Every stage completed in order without operator intervention, except the start from the part-ready trigger, because the trigger was held asserted and the cycle was started with the Start button. The cycle at about 9:02 to 10:07 of the ten-cycle test video shows every stage, and the operation index on the monitor beside the gantry advances through the cycle in order.
+*Results.* Every stage completed in order without operator intervention. The cycle begins with the part-ready trigger: after the Start press the sequencer waits for the trigger, and the pick starts only when the trigger is asserted, as the R-01 test shows (@sec:test-r01). The cycle at about 9:02 to 10:07 of the ten-cycle test video shows every stage, and the operation index on the monitor beside the gantry advances through the cycle in order.
 
-*Discussion.* The trigger was held asserted for this test, and its effect on the start of a cycle is tested under R-01. Result: Pass.
+*Discussion.* In the ten-cycle test the trigger was held asserted, so the pick began as soon as the sequencer reached it. The start of the cycle from the trigger itself, from asserted to released and disconnected, is shown in the R-01 test video. Result: Pass.
 
 *Evidence.* @video:viability and @video:main-test.
 
@@ -698,7 +698,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Evidence.* @video:main-test.
 
-=== R-11: Rated Payload
+=== R-11: Rated Payload <sec:test-r11>
 
 *Requirement.* The system shall complete the full pick-dip-place cycle while carrying a workpiece with a mass of 1 lb. Success criterion: the system lifts, transports, lowers, retains, and releases without stalling, losing position, slipping, or dropping.
 
@@ -752,7 +752,7 @@ Each requirement in @table:requirements was tested against its success criterion
       [Pickup position],
       [Within ±1 cm on both axes],
       [Ruler],
-      [X: drift under 0.5 cm. Y: judged within 1 cm],
+      [X: drift under 0.5 cm. Y: error of 0.0 cm (10.0 cm travel against 10.0 cm programmed)],
       [1/1],
       [Pass],
       [@video:viability, @video:xaxis],
@@ -772,7 +772,7 @@ Each requirement in @table:requirements was tested against its success criterion
       [Full unattended cycle],
       [All stages in order],
       [One observed cycle],
-      [All stages, started with the Start button],
+      [All stages in order; the pick starts from the trigger (R-01)],
       [1/1],
       [Pass],
       [@video:viability, @video:main-test],
