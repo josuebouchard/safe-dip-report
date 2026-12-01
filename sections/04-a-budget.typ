@@ -343,6 +343,16 @@
       [2],
       price[8.49],
 
+      [Fuse Holder],
+      [Nilight NI-FH01 Inline Fuse Holder, 14 AWG, ATC/ATO],
+      [10],
+      price[9.55],
+
+      [Fuses],
+      [ZIMTO Blade Fuse Assortment Kit, 120 pieces],
+      [120],
+      price[9.99],
+
       [Resistor Kit],
       [Upvivi Resistor Assortment Kit],
       [1],
@@ -423,7 +433,7 @@
       table.cell(colspan: 3, align: right)[
         *Total spent (before tax)*
       ],
-      [*#price[791.22]*],
+      [*#price[810.76]*],
     ),
 
     caption: [Total expenses to date.],
@@ -553,9 +563,14 @@
       price[6.99],
 
       [Fuse Holder],
-      [FEBRYTOLD 0-Gauge Inline Fuse Holder],
-      [1],
-      price[4.25],
+      [Nilight NI-FH01 Inline Fuse Holder, 14 AWG, ATC/ATO],
+      [3],
+      price[2.87],
+
+      [Fuses],
+      [ZIMTO Blade Fuse Assortment Kit (10 A, 3 A, and 2 A used)],
+      [3],
+      price[0.25],
 
       [Bolt and Nut Kit],
       [M5 Screw and Nut Kit],
@@ -622,7 +637,7 @@
       table.cell(colspan: 3, align: right)[
         *Total (before tax)*
       ],
-      [*#price[705.88]*],
+      [*#price[704.75]*],
     ),
 
     caption: [Cost of the final design.],
