@@ -580,9 +580,9 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Procedure.* The system was commanded to the programmed pickup position, and the position of the end effector was measured relative to the target.
 
-*Results.* The X axis showed drift under 0.5 cm. For the Y axis, the ruler readings of the R-04 test (@sec:test-r04) give a travel of 10.0 cm between the top and the bottom of the move, against 10.0 cm programmed, which is a Y error of 0.0 cm within the reading of the ruler.
+*Results.* The X axis was read with a ruler at its three stops (@video:xaxis). The input stop read 4.0 cm, the dip stop 29.0 cm (±0.25 cm), and the output stop 48.75 cm. Counted from the input stop, the dip is at 25.0 cm and the output at 44.75 cm, against 25.0 cm and 45.0 cm programmed. The X error is therefore 0.0 cm (±0.25 cm) at the dip and 0.25 cm at the output. For the Y axis, the ruler readings of the R-04 test (@sec:test-r04) give a travel of 10.0 cm between the top and the bottom of the move, against 10.0 cm programmed, which is a Y error of 0.0 cm within the reading of the ruler.
 
-*Discussion.* Both results are measurements and meet the criterion. The Y reading was taken on one cycle of the ten-cycle test. A later video of the X axis shows a consistent reading of about 4 cm at home across repeated moves (@video:xaxis), which shows the ruler reading at the input, dip, and output stops on two passes. The drift of the X axis in that video was not greater than 0.25 cm. Because each cycle homes both axes on their limit switches, the errors do not add up from one cycle to the next. Result: Pass.
+*Discussion.* Both results are measurements and meet the criterion. The X readings come from two passes over the three stops in the X-axis video, and the drift of the X axis between the passes was not greater than 0.25 cm. The Y reading was taken on one cycle of the ten-cycle test. Because each cycle homes both axes on their limit switches, the errors do not add up from one cycle to the next. Result: Pass.
 
 *Evidence.* @video:viability, @video:xaxis, and, for the Y axis, @video:main-test.
 
@@ -752,7 +752,7 @@ Each requirement in @table:requirements was tested against its success criterion
       [Pickup position],
       [Within ±1 cm on both axes],
       [Ruler],
-      [X: drift under 0.5 cm. Y: error of 0.0 cm (10.0 cm travel against 10.0 cm programmed)],
+      [X: error of at most 0.25 cm (dip at 25.0 cm and output at 44.75 cm from the input, against 25.0 cm and 45.0 cm programmed). Y: error of 0.0 cm (10.0 cm travel against 10.0 cm programmed)],
       [1/1],
       [Pass],
       [@video:viability, @video:xaxis],
