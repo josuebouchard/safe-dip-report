@@ -419,7 +419,7 @@ This section records each significant problem found during the build, its cause,
   symptom: [During the first group test, the X axis skipped a few steps.],
   cause: [The skipped steps were largely attributed to the way the belt had been temporarily tensioned.],
   solution: [The motor and belt supports were completed, and the rear motor mount and the belt were moved toward the end of the frame. The belt is no longer overtightened, because its ridges transfer the motion without much tension.],
-  result: [The later ruler measurement of the X axis showed drift under 0.5 cm (@sec:test-r02).],
+  result: [The later ruler measurement of the X axis showed a drift of no more than 0.25 cm between passes (@sec:test-r02).],
 )
 
 === Electromagnet Overheating
@@ -580,9 +580,9 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Procedure.* The system was commanded to the programmed pickup position, and the position of the end effector was measured relative to the target.
 
-*Results.* The X axis showed drift under 0.5 cm. For the Y axis, the ruler readings of the R-04 test (@sec:test-r04) give a travel of 10.0 cm between the top and the bottom of the move, against 10.0 cm programmed, which is a Y error of 0.0 cm within the reading of the ruler.
+*Results.* With the ruler, the X axis read 4.0 cm at the input stop, 29 ± 0.25 cm at the dip stop, and 49.75 cm at the output stop. The dip and output stops are programmed 250 mm and 450 mm from the input, so the expected readings are 29.0 cm and 49.0 cm. The X error is therefore 0.0 ± 0.25 cm at the dip stop and +0.75 cm at the output stop. For the Y axis, the ruler readings of the R-04 test (@sec:test-r04) give a travel of 10.0 cm between the top and the bottom of the move, against 10.0 cm programmed, which is a Y error of 0.0 cm within the reading of the ruler.
 
-*Discussion.* Both results are measurements and meet the criterion. The Y reading was taken on one cycle of the ten-cycle test. A later video of the X axis shows a consistent reading of about 4 cm at home across repeated moves (@video:xaxis), which shows the ruler reading at the input, dip, and output stops on two passes. The drift of the X axis in that video was not greater than 0.25 cm. Because each cycle homes both axes on their limit switches, the errors do not add up from one cycle to the next. Result: Pass.
+*Discussion.* Both results are measurements and meet the criterion. The largest error is +0.75 cm, at the X output stop, which leaves 0.25 cm of margin to the ±1 cm criterion. The Y reading was taken on one cycle of the ten-cycle test. A later video of the X axis shows a consistent reading of about 4 cm at home across repeated moves (@video:xaxis), which shows the ruler reading at the input, dip, and output stops on two passes. The drift of the X axis in that video was not greater than 0.25 cm. Because each cycle homes both axes on their limit switches, the errors do not add up from one cycle to the next. Result: Pass.
 
 *Evidence.* @video:viability, @video:xaxis, and, for the Y axis, @video:main-test.
 
@@ -752,7 +752,7 @@ Each requirement in @table:requirements was tested against its success criterion
       [Pickup position],
       [Within ±1 cm on both axes],
       [Ruler],
-      [X: drift under 0.5 cm. Y: error of 0.0 cm (10.0 cm travel against 10.0 cm programmed)],
+      [X: error of 0.0 ± 0.25 cm at the dip stop and +0.75 cm at the output stop. Y: error of 0.0 cm (10.0 cm travel against 10.0 cm programmed)],
       [1/1],
       [Pass],
       [@video:viability, @video:xaxis],
