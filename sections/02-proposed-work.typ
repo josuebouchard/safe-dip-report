@@ -236,7 +236,7 @@ The less stringent requirements of the #zi.V[12] line means that it can be provi
 Finally, for the #zi.V[5] line, as shown in @block-diagram:hardware, the ZX-052 V2.0 buck converter board, which is based on the LM2596 @lm2596-datasheet, was chosen.
 
 #figure(
-  image("../images/hardware/buck-converter.png", width: 30%),
+  image("../images/hardware/buck-converter.png", width: 45%),
   caption: [ZX-052 V2.0 buck converter board, based on the LM2596]
 )
 
