@@ -580,7 +580,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Procedure.* The system was commanded to the programmed pickup position, and the position of the end effector was measured relative to the target.
 
-*Results.* The X axis was read with a ruler at its three stops in the X-axis video (@video:xaxis): 4 cm at the input stop, 29 cm at the dip stop, and 49 cm at the output stop. Every reading is ±0.25 cm, because the ruler was far from the camera and lining it up with the black assembly was difficult. Counted from the input stop, the dip is at 25 cm and the output at 45 cm, against 250 mm and 450 mm programmed, so the X error is 0.0 cm. Each distance is the difference of two readings, so its uncertainty is at most ±0.5 cm. For the Y axis, the ruler readings of the R-04 test (@sec:test-r04) give a travel of 10.0 cm between the top and the bottom of the move, against 10.0 cm programmed, which is a Y error of 0.0 cm within the reading of the ruler.
+*Results.* The X axis was read with a ruler at its three stops in the X-axis video (@video:xaxis): 4 cm at the input stop, 29 cm at the dip stop, and 49 cm at the output stop. Every reading is ±0.25 cm, because the ruler was far from the camera and lining it up with the black assembly was difficult. The ruler was simply placed beside the axis, so its zero is not tied to anything: the input stop is the origin of the axis (0 mm, 40 mm past the home switch after the back-off), and the distances are counted from it. Counted from the input stop, the dip is at 25 cm and the output at 45 cm, against 250 mm and 450 mm programmed, so the X error is 0.0 cm. Each distance is the difference of two readings, so its uncertainty is at most ±0.5 cm. For the Y axis, the ruler readings of the R-04 test (@sec:test-r04) give a travel of 10.0 cm between the top and the bottom of the move, each reading being ±0.25 cm, so ±0.5 cm for the travel. It is against 10.0 cm programmed, which is a Y error of 0.0 cm (±0.5 cm).
 
 *Discussion.* Both results are measurements and meet the criterion, even with the largest uncertainty of ±0.5 cm on the X distances. The X readings come from two passes over the three stops in the X-axis video, and the drift between the passes was not greater than 0.25 cm. The Y reading was taken on one cycle of the ten-cycle test. Because each cycle homes both axes on their limit switches, the errors do not add up from one cycle to the next. Result: Pass.
 
@@ -608,7 +608,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Procedure.* One dip sequence was executed during the ten-cycle unattended test, and the position of the vertical axis was read on the ruler at the top and at the bottom of the move.
 
-*Results.* The vertical axis read 9.3 cm at the top and 19.3 cm at the bottom, which is an immersion depth of 10.0 cm. The programmed depth was 100 mm, so the measured depth is within the ±1 cm tolerance.
+*Results.* The vertical axis read 9.3 cm at the top and 19.3 cm at the bottom, each ±0.25 cm. The depth is the difference of the two readings, 10.0 cm ± 0.5 cm. The programmed depth was 100 mm, so the error is 0.0 cm, within ±0.5 cm and inside the ±1 cm tolerance.
 
 *Discussion.* The depth was measured on one cycle. Result: Pass.
 
@@ -752,7 +752,7 @@ Each requirement in @table:requirements was tested against its success criterion
       [Pickup position],
       [Within ±1 cm on both axes],
       [Ruler],
-      [X: error of 0.0 cm (±0.5 cm). Y: error of 0.0 cm (10.0 cm travel against 10.0 cm programmed)],
+      [X: error of 0.0 cm (±0.5 cm). Y: error of 0.0 cm (±0.5 cm; 10.0 cm travel against 10.0 cm programmed)],
       [1/1],
       [Pass],
       [@video:viability, @video:xaxis],
@@ -766,7 +766,7 @@ Each requirement in @table:requirements was tested against its success criterion
       [Pass],
       [@video:viability],
 
-      [R-04], [Immersion depth], [Within ±1 cm], [Ruler], [10.0 cm against 10 cm programmed], [1/1], [Pass], [@video:main-test],
+      [R-04], [Immersion depth], [Within ±1 cm], [Ruler], [10.0 cm (±0.5 cm) against 10 cm programmed], [1/1], [Pass], [@video:main-test],
       [R-05], [Dwell time], [Within ±1 s], [Video timing], [2.10 s against 2.00 s programmed], [1/1], [Pass], [@video:main-test],
       [R-06],
       [Full unattended cycle],
