@@ -546,6 +546,158 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Diode:1N4007"
 			(pin_numbers
 				(hide yes)
@@ -4651,16 +4803,16 @@
 		(uuid "10c82e2b-b12b-4618-9ebc-42b3cc5849ba")
 	)
 	(junction
+		(at 80.01 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24d09fcf-8b65-4b68-a079-b028bcf42126")
+	)
+	(junction
 		(at 189.23 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3318dd38-6d19-4d8f-963b-e77f31be13ef")
-	)
-	(junction
-		(at 81.28 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3f6b81cf-8f11-4c8e-896e-984bec7f75bd")
 	)
 	(junction
 		(at 229.87 127)
@@ -4844,7 +4996,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 87.63) (xy 86.36 87.63)
+			(xy 90.17 87.63) (xy 86.36 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4901,6 +5053,16 @@
 			(type default)
 		)
 		(uuid "1179ff2c-f675-462a-8fdb-f042057ee39f")
+	)
+	(wire
+		(pts
+			(xy 92.71 72.39) (xy 92.71 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12110a2c-3f93-4985-8731-59b3a686f072")
 	)
 	(wire
 		(pts
@@ -5014,16 +5176,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 82.55) (xy 88.9 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "213cc2ff-4963-4bb7-b044-851e0278a14b")
-	)
-	(wire
-		(pts
 			(xy 77.47 121.92) (xy 77.47 124.46)
 		)
 		(stroke
@@ -5041,6 +5193,16 @@
 			(type default)
 		)
 		(uuid "259586ca-a727-4dc7-b617-7c6716ace895")
+	)
+	(wire
+		(pts
+			(xy 88.9 82.55) (xy 90.17 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b1ae379-790e-4841-b63f-938c8f6f35ac")
 	)
 	(wire
 		(pts
@@ -5161,6 +5323,16 @@
 			(type default)
 		)
 		(uuid "3dd9aebe-c9e9-4fac-a880-22764afa72ce")
+	)
+	(wire
+		(pts
+			(xy 92.71 73.66) (xy 88.9 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e9bf198-7061-419c-8498-bf473236e360")
 	)
 	(wire
 		(pts
@@ -5374,7 +5546,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 82.55) (xy 81.28 82.55)
+			(xy 78.74 82.55) (xy 80.01 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5454,7 +5626,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 87.63) (xy 111.76 87.63)
+			(xy 110.49 87.63) (xy 111.76 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5484,7 +5656,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 53.34) (xy 83.82 50.8)
+			(xy 93.98 53.34) (xy 93.98 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5614,6 +5786,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 82.55) (xy 81.28 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9212ff7d-f3dc-49c8-a75d-e7ab1441d44c")
+	)
+	(wire
+		(pts
 			(xy 189.23 67.31) (xy 189.23 69.85)
 		)
 		(stroke
@@ -5721,6 +5903,16 @@
 			(type default)
 		)
 		(uuid "aa6605f0-69f9-4348-8588-39e950710b8f")
+	)
+	(wire
+		(pts
+			(xy 88.9 53.34) (xy 93.98 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab11c7f0-4d4d-48bf-a05a-f4b754a7cc96")
 	)
 	(wire
 		(pts
@@ -5844,7 +6036,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 55.88) (xy 83.82 55.88)
+			(xy 78.74 55.88) (xy 93.98 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5924,13 +6116,13 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 80.01) (xy 81.28 82.55)
+			(xy 80.01 73.66) (xy 81.28 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d5c0f49b-c9be-4530-b954-05a922c9a5a1")
+		(uuid "d4531847-88a5-4a73-9f23-e4604999fe92")
 	)
 	(wire
 		(pts
@@ -5944,7 +6136,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 53.34) (xy 83.82 53.34)
+			(xy 78.74 53.34) (xy 81.28 53.34)
 		)
 		(stroke
 			(width 0)
@@ -5954,7 +6146,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 82.55) (xy 111.76 82.55)
+			(xy 110.49 82.55) (xy 111.76 82.55)
 		)
 		(stroke
 			(width 0)
@@ -6021,6 +6213,16 @@
 			(type default)
 		)
 		(uuid "def44156-7bcc-4b14-993f-4a6f9d6c65e7")
+	)
+	(wire
+		(pts
+			(xy 80.01 73.66) (xy 80.01 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfa544fb-1555-44fb-aac5-3d4547cc738d")
 	)
 	(wire
 		(pts
@@ -6154,7 +6356,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 55.88) (xy 83.82 57.15)
+			(xy 93.98 55.88) (xy 93.98 57.15)
 		)
 		(stroke
 			(width 0)
@@ -7434,6 +7636,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 85.09 53.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48464a0b-ad18-4672-b184-7db787ca7013")
+		(property "Reference" "F1"
+			(at 85.09 49.022 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10A ATC"
+			(at 85.09 51.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 55.118 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 85.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "79482926-454d-4289-8a0b-c16221d3e4b3")
+		)
+		(pin "1"
+			(uuid "8665e646-0f28-4e97-ad5f-44eb6a2216ad")
+		)
+		(instances
+			(project "kicad_schematic"
+				(path "/1afc4718-8538-4d6d-8a8f-ac409a41c5be"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "my_lib:generic-power-supply")
 		(at 67.31 83.82 0)
 		(unit 1)
@@ -8045,6 +8326,85 @@
 			(project "kicad_schematic"
 				(path "/1afc4718-8538-4d6d-8a8f-ac409a41c5be"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 85.09 82.55 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "61bbf770-f8a9-419f-a1f0-d63899d5e718")
+		(property "Reference" "F3"
+			(at 85.09 78.486 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2A ATC"
+			(at 85.09 80.264 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 84.328 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 85.09 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a9a40895-92ed-4b30-b881-7bbbc58e4846")
+		)
+		(pin "1"
+			(uuid "d65b9e6e-4388-47b3-b708-df2f56978434")
+		)
+		(instances
+			(project "kicad_schematic"
+				(path "/1afc4718-8538-4d6d-8a8f-ac409a41c5be"
+					(reference "F3")
 					(unit 1)
 				)
 			)
@@ -9366,7 +9726,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 81.28 80.01 0)
+		(at 92.71 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9377,7 +9737,7 @@
 		(fields_autoplaced yes)
 		(uuid "8d07cb1e-7ef4-4681-afab-07088817848f")
 		(property "Reference" "#PWR06"
-			(at 81.28 83.82 0)
+			(at 92.71 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9388,7 +9748,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 81.28 74.93 0)
+			(at 92.71 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9398,7 +9758,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 80.01 0)
+			(at 92.71 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9409,7 +9769,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 80.01 0)
+			(at 92.71 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9420,7 +9780,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 81.28 80.01 0)
+			(at 92.71 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9444,7 +9804,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 83.82 50.8 0)
+		(at 93.98 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9455,7 +9815,7 @@
 		(fields_autoplaced yes)
 		(uuid "95380c7a-7606-4e16-807e-5eb9a524d5f6")
 		(property "Reference" "#PWR08"
-			(at 83.82 54.61 0)
+			(at 93.98 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9466,7 +9826,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 83.82 45.72 0)
+			(at 93.98 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9476,7 +9836,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 50.8 0)
+			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9487,7 +9847,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 50.8 0)
+			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9498,7 +9858,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 83.82 50.8 0)
+			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10353,7 +10713,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 83.82 57.15 0)
+		(at 93.98 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10364,7 +10724,7 @@
 		(fields_autoplaced yes)
 		(uuid "baeaef25-362a-4a28-90b3-3b28c4777906")
 		(property "Reference" "#PWR09"
-			(at 83.82 62.23 0)
+			(at 93.98 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10375,7 +10735,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 83.693 60.96 0)
+			(at 93.853 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10385,7 +10745,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 58.42 0)
+			(at 93.98 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10396,7 +10756,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 58.42 0)
+			(at 93.98 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10407,7 +10767,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 83.82 57.15 0)
+			(at 93.98 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10588,7 +10948,7 @@
 	)
 	(symbol
 		(lib_id "my_lib:buck-converter")
-		(at 99.06 85.09 0)
+		(at 100.33 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10598,7 +10958,7 @@
 		(dnp no)
 		(uuid "d6ea61f0-1f39-48a0-823a-a9eaa69ab977")
 		(property "Reference" "U2"
-			(at 99.06 78.74 0)
+			(at 100.33 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10608,7 +10968,7 @@
 			)
 		)
 		(property "Value" "ZX-052 V2.0"
-			(at 99.314 90.424 0)
+			(at 100.584 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10618,7 +10978,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 85.09 0)
+			(at 100.33 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10629,7 +10989,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 85.09 0)
+			(at 100.33 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10640,7 +11000,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 99.06 85.09 0)
+			(at 100.33 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10666,6 +11026,85 @@
 			(project "kicad_schematic"
 				(path "/1afc4718-8538-4d6d-8a8f-ac409a41c5be"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 85.09 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed74fd59-900f-4ea8-abcc-d06eef8c5280")
+		(property "Reference" "F2"
+			(at 85.09 69.596 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3A ATC"
+			(at 85.09 71.628 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 75.438 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 85.09 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "136998c1-6be3-497f-8a16-c48d229eddce")
+		)
+		(pin "1"
+			(uuid "83f1347d-8818-4ed9-af5c-899e4a615c8e")
+		)
+		(instances
+			(project "kicad_schematic"
+				(path "/1afc4718-8538-4d6d-8a8f-ac409a41c5be"
+					(reference "F2")
 					(unit 1)
 				)
 			)
