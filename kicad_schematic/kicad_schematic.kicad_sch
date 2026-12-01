@@ -6,8 +6,8 @@
 	(paper "USLetter")
 	(title_block
 		(title "Safe-Dip")
-		(date "2026-11-20")
-		(rev "V3")
+		(date "2026-11-30")
+		(rev "V4")
 		(company "Valencia College - Senior Design")
 		(comment 1 "Josué Bouchard & Adriano Mena")
 	)
