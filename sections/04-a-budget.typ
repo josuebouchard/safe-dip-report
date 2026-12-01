@@ -269,7 +269,7 @@
       price[14.00],
 
       [Buck Converter],
-      [LM2596 DC-DC Buck Converter],
+      [ZX-052 V2.0 DC-DC Buck Converter (LM2596)],
       [3],
       price[13.99],
 
@@ -498,7 +498,7 @@
       price[14.00],
 
       [Buck Converter],
-      [LM2596 DC-DC Buck Converter],
+      [ZX-052 V2.0 DC-DC Buck Converter (LM2596)],
       [1],
       price[4.67],
 
