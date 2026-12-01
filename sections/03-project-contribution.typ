@@ -546,7 +546,7 @@ The mechanical parts required learning both Onshape and the slicer software, and
 
 == Requirement Testing and Results <sec:testing>
 
-Each requirement in @table:requirements was tested against its success criterion. All testing used an unheated, laboratory-safe medium at room temperature and the approved 1 lb prototype payload; the prototype does not validate operation at the intended industrial temperature or with a production coating medium. The first results were recorded in @video:viability, and the later ones in @video:main-test, @video:xaxis, @video:trigger, and @video:estop.
+Each requirement in @table:requirements was tested against its success criterion. All testing used an unheated, laboratory-safe medium at room temperature and the approved 1 lb prototype payload; the prototype does not validate operation at the intended industrial temperature or with a production coating medium. The first results were recorded in @video:viability, and the later ones in @video:main-test, @video:xaxis, @video:trigger, and @video:estop. Times in the video evidence are written as hours:minutes:seconds.milliseconds. The ten-cycle video runs at 29.97 frames per second, and a time that was read only to the second ends in .000.
 
 #video("viability-video.mp4", [Checkpoint 2 viability demonstration of the integrated prototype])<video:viability>
 
@@ -612,7 +612,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Discussion.* The depth was measured on one cycle. Result: Pass.
 
-*Evidence.* @video:main-test, in the clip with the ruler that starts at 1:38. The top reading, 9.3 cm, is at 0:10:13 and the bottom reading, 19.3 cm, is at 0:36:15 (minutes, seconds, and frames).
+*Evidence.* @video:main-test. The top reading, 9.3 cm, is at 0:00:10.434 and the bottom reading, 19.3 cm, is at 0:00:36.501.
 
 === R-05: Dwell Time
 
@@ -620,13 +620,13 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Test setup.* The video of the ten-cycle unattended test, measured frame by frame in DaVinci Resolve at 29.97 frames per second. A stopwatch in the shot shows that the video is not spliced.
 
-*Procedure.* In the cycle that begins at about 9:02, the dwell was measured from the first frame in which the orange shaft coupler stops to the last frame in which it is still in the same position.
+*Procedure.* In the cycle that begins at about 0:09:02.000, the dwell was measured from the first frame in which the orange shaft coupler stops to the last frame in which it is still in the same position.
 
-*Results.* The dwell lasted 2.10 s, from 9:16:06 to 9:18:09 in minutes, seconds, and frames. The programmed dwell was 2000 ms, so the error is +0.10 s, within the ±1 s tolerance.
+*Results.* The dwell lasted 2.10 s, from 0:09:16.200 to 0:09:18.300. The programmed dwell was 2000 ms, so the error is +0.10 s, within the ±1 s tolerance.
 
 *Discussion.* The dwell was measured on one cycle. Result: Pass.
 
-*Evidence.* @video:main-test, 9:16:06 to 9:18:09.
+*Evidence.* @video:main-test, 0:09:16.200 to 0:09:18.300.
 
 === R-06: Full Unattended Cycle
 
@@ -636,7 +636,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Procedure.* A cycle was started, and each stage was observed in order.
 
-*Results.* Every stage completed in order without operator intervention. The cycle begins with the part-ready trigger: after the Start press the sequencer waits for the trigger, and the pick starts only when the trigger is asserted, as the R-01 test shows (@sec:test-r01). The cycle at about 9:02 to 10:07 of the ten-cycle test video shows every stage, and the operation index on the monitor beside the gantry advances through the cycle in order.
+*Results.* Every stage completed in order without operator intervention. The cycle begins with the part-ready trigger: after the Start press the sequencer waits for the trigger, and the pick starts only when the trigger is asserted, as the R-01 test shows (@sec:test-r01). The cycle at about 0:09:02.000 to 0:10:07.000 of the ten-cycle test video shows every stage, and the operation index on the monitor beside the gantry advances through the cycle in order.
 
 *Discussion.* In the ten-cycle test the trigger was held asserted, so the pick began as soon as the sequencer reached it. The start of the cycle from the trigger itself, from asserted to released and disconnected, is shown in the R-01 test video. Result: Pass.
 
@@ -682,7 +682,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Discussion.* Fault reporting was implemented after the viability video was recorded. The criterion asks for at least one detectable fault, and the emergency-stop fault is shown latched and marked as the first fault, both in the ten-cycle test and in the emergency-stop test. The other faults were not provoked. Result: Pass.
 
-*Evidence.* @video:viability for state reporting, @video:estop and @fig:dashboard-estop for the fault. In @video:main-test, the monitor shown beside the gantry changes its operation index as the X axis moves toward the dip (9:06) and as the Y axis goes down into the bath (9:10), and the emergency-stop fault is latched and marked as the first fault at 11:51, with the message to release the emergency stop and press Start.
+*Evidence.* @video:viability for state reporting, @video:estop and @fig:dashboard-estop for the fault. In @video:main-test, the monitor shown beside the gantry changes its operation index as the X axis moves toward the dip (0:09:06.000) and as the Y axis goes down into the bath (0:09:10.000), and the emergency-stop fault is latched and marked as the first fault at 0:11:51.000, with the message to release the emergency stop and press Start.
 
 === R-10: Ten Consecutive Cycles
 
@@ -692,7 +692,7 @@ Each requirement in @table:requirements was tested against its success criterion
 
 *Procedure.* Command ten consecutive full cycles, recording the cycle time, commanded and measured immersion depth, and measured dwell time for each.
 
-*Results.* The ten-cycle test video shows ten complete cycles and part of an eleventh, one after the other, with the X axis reaching the bath about every 65 s, from about 0:25 to 11:18. The part was placed by hand at the input station in every cycle, because the prototype has no input table. The depth and the dwell were measured on one cycle (R-04 and R-05).
+*Results.* The ten-cycle test video shows ten complete cycles and part of an eleventh, one after the other, with the X axis reaching the bath about every 65 s, from about 0:00:25.000 to 0:11:18.000. The part was placed by hand at the input station in every cycle, because the prototype has no input table. The depth and the dwell were measured on one cycle (R-04 and R-05).
 
 *Discussion.* The ten cycles ran back to back, with the part-ready trigger held asserted. Result: Pass.
 
