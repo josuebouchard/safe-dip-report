@@ -126,8 +126,8 @@ The movement emergency stop is implemented as a Category 0 stop of the movement 
       [A conventional electromagnet does not retain the workpiece after a total loss of magnet power. This is a prototype limitation and must not be described as fail-safe load retention.],
   
       [Electrical fault or short circuit],
-      [Fuses are installed in the prototype power branches, and exposed connections are insulated and secured before operation.],
-      [Fuse ratings and conductor sizes must be finalized from the actual branch currents and selected hardware.],
+      [Three fuses protect the prototype power branches (@table:fuses), and exposed connections are insulated and secured before operation.],
+      [The fuse ratings are based on the rated currents of the power budget, not on measured currents.],
   
       [Loss of position reference],
       [Normally-closed limit switches provide homing and boundary references, while the external part-ready trigger must be asserted before a cycle begins.],

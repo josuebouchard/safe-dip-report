@@ -180,7 +180,23 @@ This stop path is intentionally independent of firmware and programmable logic, 
 
 A separate effector driver switches the electromagnet coil supply and is not included in the Category 0 cutoff. The electromagnet is treated as a load-holding device rather than as a hazardous actuator that must be immediately de-energized. Removing power from it during an emergency stop could create a secondary hazard by releasing the suspended ferromagnetic part into the coating bath. IEC 60204-1 requires the emergency-stop function to avoid creating such additional hazards @iec-60204-1. The electromagnet therefore remains energized during the stop, and the part is released in a controlled manner only after motion has ceased.
 
-An inline fuse holder provides overcurrent protection for the switched supply rail.
+Three blade fuses (ATC type) protect the power branches, as the schematic shows (@appendix:schematic). @table:fuses lists them. The rating of each fuse is above the normal current of its branch, which follows from the power budget (@power-budget).
+
+#figure(
+  table(
+    columns: (0.5fr, 2.3fr, 0.7fr, 2.1fr),
+    align: (center + horizon, left + horizon, center + horizon, left + horizon),
+    inset: (x: 0.5em, y: 0.5em),
+    stroke: 0.5pt,
+
+    table.header([*Fuse*], [*Branch it protects*], [*Rating*], [*Normal current of the branch*]),
+
+    [F1], [Output of the 24 V supply, which feeds the stepper drivers through relay K1], [10 A], [6.6 A (158.4 W divided by 24 V, with the motors at their rated current)],
+    [F2], [Output of the 12 V supply that feeds the electromagnet through relay K3], [3 A], [1.5 A (the electromagnet)],
+    [F3], [Output of the 12 V supply that feeds the 12 V to 5 V converter], [2 A], [About 0.2 A (2.3 W divided by 12 V, neglecting the converter losses)],
+  ),
+  caption: [Fuses of the prototype and the branches they protect.],
+) <table:fuses>
 
 
 #figure(
